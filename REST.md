@@ -1,5 +1,3 @@
-#REST Standards
-
 ## HTTP Methods
 
 * GET: Get one or more resources.
