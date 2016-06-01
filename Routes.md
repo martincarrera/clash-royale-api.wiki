@@ -1,27 +1,27 @@
-# Public routes
+## Public routes
 
-## Arenas
+### Arenas
 
 `/api/arenas`
 
-## Cards
+### Cards
 
 `/api/cards`
 
-## Chests
+### Chests
 
 `/api/chests`
 
-## Players
+### Players
 
 `/api/players`
 
-# Private routes
+## Private routes
 
-## Auth
+### Auth
 
 `/api/authentication`
 
-## CMS
+### CMS
 
 `/cms/`
